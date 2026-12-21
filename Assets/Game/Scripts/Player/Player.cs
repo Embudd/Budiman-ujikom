@@ -8,6 +8,8 @@ public class Player : MonoBehaviour
     [SerializeField] private CharacterController _characterController;
     [SerializeField] private GameObject _foodPrefab;
     [SerializeField] private Transform _foodPositionWhenSpawn;
+    [SerializeField] private AudioSource _audioSource;
+    [SerializeField] private AudioClip _throwClip;
 
     private Vector2 _moveInput;
 
@@ -67,6 +69,11 @@ public class Player : MonoBehaviour
     private void Throw()
     {                
         Instantiate(_foodPrefab, _foodPositionWhenSpawn.position, Quaternion.identity);        
+    }
+
+    private void SFXThrow()
+    {
+        _audioSource.PlayOneShot(_throwClip);
     }
 }
 

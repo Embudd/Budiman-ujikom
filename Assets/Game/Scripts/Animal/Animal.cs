@@ -6,6 +6,7 @@ public abstract class Animal : MonoBehaviour
     [SerializeField] protected float _moveSpeed = 250;
     [SerializeField] protected int _deathScore = 1;
     [SerializeField] protected ParticleSystem _deathVFX;
+    [SerializeField] protected AudioSource _audioSource;
 
     private void Awake()
     {
@@ -31,6 +32,7 @@ public abstract class Animal : MonoBehaviour
         {
             Score.Instance.AddScore();
             Destroy(other.gameObject);
+            Instantiate(_audioSource);
             Instantiate(_deathVFX, transform.position, Quaternion.identity);
             Destroy(gameObject);
         }

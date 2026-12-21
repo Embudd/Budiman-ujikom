@@ -284,6 +284,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 17ebb65de380b3347a7bd854e0fed04c, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 410444b160947044e9afacd9b8e46717, type: 2}
     - target: {fileID: 6700797307110724646, guid: 17ebb65de380b3347a7bd854e0fed04c, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -344,9 +348,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _rigidbody: {fileID: 0}
-  _moveSpeed: 250
+  _moveSpeed: 100
   _deathScore: 1
   _deathVFX: {fileID: 3744652926533769288, guid: 53a033e013e82f7449897abc9373eea1, type: 3}
+  _audioSource: {fileID: 2277926251781722317, guid: b2bdba3bee45f6c4abe89e3894e55d1e, type: 3}
 --- !u!54 &7203338257471687869
 Rigidbody:
   m_ObjectHideFlags: 0
