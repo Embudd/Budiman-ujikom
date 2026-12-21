@@ -28,7 +28,13 @@ public abstract class Animal : MonoBehaviour
     {
         if (other.CompareTag("Food"))
         {
+            Score.Instance.AddScore();
             Debug.Log("Collide with food");
+        }
+
+        if (other.CompareTag("ReduceScoreWall"))
+        {
+            Score.Instance.ReduceScore();
         }
     }
 }

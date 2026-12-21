@@ -22,7 +22,7 @@ public class InputManager : MonoBehaviour
         }
         else
         {
-            Destroy(this);
+            Destroy(gameObject);
         }        
 
         _gameInputActions = new GameInputActions();
