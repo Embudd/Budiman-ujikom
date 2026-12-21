@@ -1,3 +1,4 @@
+using Unity.Mathematics;
 using UnityEngine;
 
 public class AnimalSpawner : MonoBehaviour
@@ -27,13 +28,13 @@ public class AnimalSpawner : MonoBehaviour
 
     private void SpawnAnimal()
     {
-        int randomIndex = Random.Range(0, _animals.Length);        
-        Instantiate(_animals[randomIndex], GetRandomPosition(), Quaternion.identity);;
+        int randomIndex = UnityEngine.Random.Range(0, _animals.Length);        
+        Instantiate(_animals[randomIndex], GetRandomPosition(), quaternion.identity);;
     }
 
     private Vector3 GetRandomPosition()
     {
-        float randomXPosition = Random.Range(_minXSpawnPosition, _maxXSpawnPosition);
+        float randomXPosition = UnityEngine.Random.Range(_minXSpawnPosition, _maxXSpawnPosition);
         return new Vector3(randomXPosition, 0f, _zSpawnPositon);
     }
 }

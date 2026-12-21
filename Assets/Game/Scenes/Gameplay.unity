@@ -821,7 +821,7 @@ GameObject:
   - component: {fileID: 836657616}
   - component: {fileID: 836657618}
   m_Layer: 5
-  m_Name: GameFinishPanel
+  m_Name: GameOverPanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -935,6 +935,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _animals:
   - {fileID: 5941931762501884623, guid: 898587fae1406454c88930af58283ad3, type: 3}
+  - {fileID: 4745205555429431684, guid: 850ed46d58085624b8f309396b4c1900, type: 3}
+  - {fileID: 5521534098321563263, guid: 9d9021a1f5733c14fa8e6212bcdb8781, type: 3}
+  - {fileID: 2249205792293564761, guid: 2f397512d86404b4c8bf392fa6c314ab, type: 3}
   _spawnInterval: 2
   _minXSpawnPosition: -14
   _maxXSpawnPosition: 14

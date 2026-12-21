@@ -8,14 +8,11 @@ public class GameOver : MonoBehaviour
     [SerializeField] private Button _retryButton;
     [SerializeField] private Button _mainMenuButton;
 
-    private void Awake()
-    {
-        _retryButton.onClick.AddListener(SceneLoader.Instance.LoadGameplayScene);
-        _mainMenuButton.onClick.AddListener(SceneLoader.Instance.LoadMainMenuScene);
-    }
-
     private void Start()
     {
+        
+        _retryButton.onClick.AddListener(SceneLoader.Instance.LoadGameplayScene);
+        _mainMenuButton.onClick.AddListener(SceneLoader.Instance.LoadMainMenuScene);
         _timer.OnTimerFinsihed += ShowGameOverPanel;
         _gameOverPanel.SetActive(false);        
     }
