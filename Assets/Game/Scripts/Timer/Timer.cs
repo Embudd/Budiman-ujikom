@@ -38,6 +38,6 @@ public class Timer : MonoBehaviour
 
     private void UpdateTimerUI()
     {
-        _timerText.text = "Timer : " + _currentTimer;
+        _timerText.text = "Timer : " + _currentTimer.ToString();
     }
 }
