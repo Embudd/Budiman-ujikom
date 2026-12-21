@@ -5,6 +5,7 @@ public abstract class Animal : MonoBehaviour
     [SerializeField] private Rigidbody _rigidbody;
     [SerializeField] protected float _moveSpeed = 250;
     [SerializeField] protected int _deathScore = 1;
+    [SerializeField] protected ParticleSystem _deathVFX;
 
     private void Awake()
     {
@@ -29,7 +30,8 @@ public abstract class Animal : MonoBehaviour
         if (other.CompareTag("Food"))
         {
             Score.Instance.AddScore();
-            Debug.Log("Collide with food");
+            Instantiate(_deathVFX, transform.position, Quaternion.identity);
+            Destroy(gameObject);
         }
 
         if (other.CompareTag("ReduceScoreWall"))
