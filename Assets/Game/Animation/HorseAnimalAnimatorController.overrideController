@@ -9,5 +9,5 @@ AnimatorOverrideController:
   m_Name: HorseAnimalAnimatorController
   m_Controller: {fileID: 9100000, guid: 410444b160947044e9afacd9b8e46717, type: 2}
   m_Clips:
-  - m_OriginalClip: {fileID: 2579135994432767182, guid: 17ebb65de380b3347a7bd854e0fed04c, type: 3}
+  - m_OriginalClip: {fileID: -4709847826390605136, guid: d8dcd9cdff4e98940bc0e1e681244394, type: 3}
     m_OverrideClip: {fileID: 8425542160673139225, guid: 4b3cf8353ced51148982cf721c363fb1, type: 3}

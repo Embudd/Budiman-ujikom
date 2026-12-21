@@ -5,6 +5,8 @@ public class MainMenuUI : MonoBehaviour
 {
     [SerializeField] private Button _playButton;
     [SerializeField] private Button _exitButton;
+    [SerializeField] private AudioSource _audioSource;
+    [SerializeField] private AudioClip _clickButtonClip;
 
     private void Start()
     {
@@ -16,6 +18,11 @@ public class MainMenuUI : MonoBehaviour
     {
         _playButton.onClick.RemoveListener(SceneLoader.Instance.LoadGameplayScene);
         _exitButton.onClick.RemoveListener(Exit);
+    }
+
+    public void OnButtonClickAudio()
+    {
+        _audioSource.PlayOneShot(_clickButtonClip);
     }
 
     private void Exit()

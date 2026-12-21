@@ -7,6 +7,8 @@ public class GameOver : MonoBehaviour
     [SerializeField] private GameObject _gameOverPanel;
     [SerializeField] private Button _retryButton;
     [SerializeField] private Button _mainMenuButton;
+    [SerializeField] private AudioSource _audioSource;
+    [SerializeField] private AudioClip _clickButtonClip;
 
     private void Start()
     {
@@ -22,6 +24,11 @@ public class GameOver : MonoBehaviour
         _retryButton.onClick.RemoveListener(SceneLoader.Instance.LoadGameplayScene);
         _mainMenuButton.onClick.RemoveListener(SceneLoader.Instance.LoadMainMenuScene);
         _timer.OnTimerFinsihed -= ShowGameOverPanel;
+    }
+
+    public void OnButtonClickAudio()
+    {
+        _audioSource.PlayOneShot(_clickButtonClip);
     }
 
     private void ShowGameOverPanel()
