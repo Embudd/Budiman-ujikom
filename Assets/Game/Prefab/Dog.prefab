@@ -100,7 +100,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _rigidbody: {fileID: 0}
-  _moveSpeed: 250
+  _moveSpeed: 100
   _deathScore: 1
   _deathVFX: {fileID: 3744652926533769288, guid: 53a033e013e82f7449897abc9373eea1, type: 3}
 --- !u!54 &3170407357288866774

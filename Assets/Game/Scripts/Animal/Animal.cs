@@ -30,6 +30,7 @@ public abstract class Animal : MonoBehaviour
         if (other.CompareTag("Food"))
         {
             Score.Instance.AddScore();
+            Destroy(other.gameObject);
             Instantiate(_deathVFX, transform.position, Quaternion.identity);
             Destroy(gameObject);
         }
